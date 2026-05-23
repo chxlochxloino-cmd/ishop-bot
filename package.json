@@ -1,0 +1,13 @@
+{
+  "name": "ishop-bot",
+  "version": "1.0.0",
+  "description": "Facebook Messenger Bot для iPhone магазина",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
